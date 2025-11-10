@@ -1,2 +1,2 @@
 # Choclate Can
-This is for my youtube channel tutorial.
+Design Concept that i created - 
